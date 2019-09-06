@@ -1,0 +1,53 @@
+## Change log:  
+
+__v1.2.0__  
+
+- JSON path settings  
+- File path to JSON on your system. FS module will be loaded and JSON Data deleted from your Atom settings.  
+- source optimization  
+- settings update  
+
+__v1.1.4__  
+
+- README.md settings updated  
+
+__v1.1.3__  
+
+- README.md update of images    
+
+__v1.1.2__  
+
+- mouseover background  
+
+__v1.1.1__  
+
+- README.md text update  
+
+__v1.1.0__  
+
+- keywords  
+- text gamma  
+- settings text update  
+- show icons setting  
+
+__v1.0.3__  
+
+- package activity  
+- input styling  
+- save folder name button  
+
+__v1.0.2__  
+
+- change folder name  
+- UI and source optimization  
+
+__v1.0.1__  
+
+- reverse folder paths  
+- UI and source optimization  
+
+__v1.0.0__  
+
+- bookmarks in Atom settings  
+- text color and size  
+- priority of panel  
