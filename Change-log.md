@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.2.2__  
+
+- path resolver using system separator  
+
 __v1.2.1__  
 
 - FS dynamic load in settings escape sequence  
