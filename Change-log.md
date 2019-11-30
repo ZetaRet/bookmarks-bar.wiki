@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.3.0__  
+
+- `metaKey` support of `MouseEvent.ctrlKey` combinations  
+- save folder name from modal reverts on focus out  
+
 __v1.2.2__  
 
 - path resolver using system separator  
