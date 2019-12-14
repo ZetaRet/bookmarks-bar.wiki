@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.3.2__  
+
+- change click combinations  
+
 __v1.3.1__  
 
 - optimize UI  
