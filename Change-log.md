@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.3.1__  
+
+- optimize UI  
+- add `electron` open files in explorer  
+
 __v1.3.0__  
 
 - `metaKey` support of `MouseEvent.ctrlKey` combinations  
