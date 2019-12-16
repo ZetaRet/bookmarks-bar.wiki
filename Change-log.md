@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.3.3__  
+
+- optimize UI  
+- add modal button hovers and bookmark style  
+
 __v1.3.2__  
 
 - change click combinations  
