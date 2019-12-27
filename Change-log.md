@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.0__  
+
+- text hover color of folder/file/bookmark button setting  
+
 __v1.3.3__  
 
 - optimize UI  
