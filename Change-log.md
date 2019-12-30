@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.1__  
+
+- `panel` is completely hidden on `bookmarks` `no` setting  
+
 __v1.4.0__  
 
 - text hover color of folder/file/bookmark button setting  
