@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.5.0__  
+
+- support of `Atom Material` theme  
+- increase `min-width` of `folder modal` to `580px`  
+
 __v1.4.1__  
 
 - `panel` is completely hidden on `bookmarks` `no` setting  
