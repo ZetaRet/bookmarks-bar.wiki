@@ -1,5 +1,12 @@
 ## Change log:  
 
+__v2.0.0__  
+
+- force major  
+- change folder colors and font-weight  
+- update UI  
+- optimize source  
+
 __v1.5.0__  
 
 - support of `Atom Material` theme  
