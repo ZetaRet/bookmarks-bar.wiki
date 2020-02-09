@@ -3,6 +3,7 @@
 __v2.0.1__  
 
 - update UI  
+- update images in `README.md`  
 
 __v2.0.0__  
 
