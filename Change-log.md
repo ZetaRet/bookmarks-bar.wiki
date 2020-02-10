@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.0.2__  
+
+- update UI in folder modal  
+
 __v2.0.1__  
 
 - update UI  
