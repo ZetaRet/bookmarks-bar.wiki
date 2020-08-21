@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v2.1.1__  
+
+- optimize source of move folders/files  
+- description added on hover  
+
 __v2.1.0__  
 
 - move folders and files by mouse dragging, JSON data updates automatically  
