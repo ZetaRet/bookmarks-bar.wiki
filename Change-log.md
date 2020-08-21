@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.1.0__  
+
+- move folders and files by mouse dragging, JSON data updates automatically  
+
 __v2.0.2__  
 
 - update UI in folder modal  
