@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v2.1.2__  
+
+- move UI functionality to new file `ui.js`  
+- move Utility functionality to new file `utils.js`  
+
 __v2.1.1__  
 
 - optimize source of move folders/files  
