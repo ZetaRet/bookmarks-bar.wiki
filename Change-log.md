@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.2.0__  
+
+- add sorting of files in folder modal and settings  
+
 __v2.1.2__  
 
 - move UI functionality to new file `ui.js`  
